@@ -1,1 +1,23 @@
 "$schema" = 'https://starship.rs/config-schema.json'
+
+# Preset: starship preset no-nerd-font (Berkeley Mono has no Nerd Font glyphs)
+
+[azure]
+symbol = "☁️ "
+
+[battery]
+full_symbol = "• "
+charging_symbol = "⇡ "
+discharging_symbol = "⇣ "
+unknown_symbol = "❓ "
+empty_symbol = "❗ "
+paused_symbol = "⏸ "
+
+[erlang]
+symbol = "ⓔ "
+
+[nodejs]
+symbol = "[⬢](bold green) "
+
+[pulumi]
+symbol = "🧊 "
