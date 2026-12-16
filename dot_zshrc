@@ -1,6 +1,8 @@
-# Managed by chezmoi from github.com/err53/dotfiles. Edit with: chezmoi edit ~/.zshrc
+# Managed by chezmoi from github.com/err53/dotfiles. Machine-specific additions go in ~/.zshrc.local.
 (( $+commands[mise] )) && eval "$(mise activate zsh)"
 (( $+commands[fzf] )) && source <(fzf --zsh)
 (( $+commands[zoxide] )) && eval "$(zoxide init zsh)"
 (( $+commands[atuin] )) && eval "$(atuin init zsh)"
 (( $+commands[starship] )) && eval "$(starship init zsh)"
+[[ -r ~/.zshrc.local ]] && source ~/.zshrc.local
+true

@@ -14,4 +14,15 @@ chezmoi init --apply https://github.com/err53/dotfiles.git
 | `~/.ssh/config` | 1Password SSH agent (macOS) |
 | `~/.config/starship.toml` | Starship prompt, No Nerd Font preset |
 | `~/Library/Application Support/Code/User/settings.json` | VS Code: Berkeley Mono, AI features off (macOS) |
+
+## Machine-specific config
+
+Each shared file also loads an optional, unmanaged local file: `~/.zshrc.local`, `~/.zprofile.local`, `~/.gitconfig.local` and `~/.ssh/config.local`. Put anything that only belongs on one machine there.
+
+To keep a machine's own VS Code settings, add this to `~/.config/chezmoi/chezmoi.toml`:
+
+```toml
+[data]
+    vscode_settings_local = true
+```
 | `~/.config/nvim` | Neovim, based on kickstart.nvim |

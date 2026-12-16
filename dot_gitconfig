@@ -3,3 +3,6 @@
 	email = 11780062+err53@users.noreply.github.com
 [init]
 	defaultBranch = main
+# Machine-specific settings and overrides (credential helpers, LFS, a different email).
+[include]
+	path = ~/.gitconfig.local

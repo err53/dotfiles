@@ -2,3 +2,7 @@ README.md
 {{ if ne .chezmoi.os "darwin" }}
 Library
 {{ end }}
+{{/* Set vscode_settings_local = true under [data] in chezmoi.toml to keep a machine's own VS Code settings. */}}
+{{ if and (hasKey . "vscode_settings_local") .vscode_settings_local }}
+Library/Application Support/Code/User/settings.json
+{{ end }}
